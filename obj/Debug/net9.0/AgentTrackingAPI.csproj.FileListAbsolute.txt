@@ -60,10 +60,10 @@ E:\agent-tracking-api\obj\Debug\net9.0\staticwebassets.build.json
 E:\agent-tracking-api\obj\Debug\net9.0\staticwebassets.build.json.cache
 E:\agent-tracking-api\obj\Debug\net9.0\staticwebassets.development.json
 E:\agent-tracking-api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-E:\agent-tracking-api\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 E:\agent-tracking-api\obj\Debug\net9.0\AgentTra.0207F56D.Up2Date
 E:\agent-tracking-api\obj\Debug\net9.0\AgentTrackingAPI.dll
 E:\agent-tracking-api\obj\Debug\net9.0\refint\AgentTrackingAPI.dll
 E:\agent-tracking-api\obj\Debug\net9.0\AgentTrackingAPI.pdb
 E:\agent-tracking-api\obj\Debug\net9.0\AgentTrackingAPI.genruntimeconfig.cache
 E:\agent-tracking-api\obj\Debug\net9.0\ref\AgentTrackingAPI.dll
+E:\agent-tracking-api\obj\Debug\net9.0\AgentTrackingAPI.sourcelink.json
